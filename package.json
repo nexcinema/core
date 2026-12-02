@@ -1,0 +1,23 @@
+{
+  "name": "@nexcinema/core",
+  "version": "1.0.0",
+  "description": "Core utilities and shared setup",
+  "author": {
+    "name": "maksimuald",
+    "email": "timofeev2001maksim@gmail.com"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "prettier": "^3.0.0"
+  },
+  "dependencies": {
+    "@trivago/prettier-plugin-sort-imports": "^5.2.2"
+  },
+  "exports": {
+    "prettier": "./src/prettier.config.mjs"
+  }
+}
