@@ -8,7 +8,7 @@ export default {
     arrowParens: "avoid",
     importOrderSeparation: true,
     importOrderSortSpecifiers: true,
-    importOrderCaseIntensitive: true,
+    importOrderCaseInsensitive: true,
     importOrderParserPlugins: [
         "classProperries",
         "decotators-legacy",
