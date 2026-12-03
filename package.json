@@ -7,7 +7,7 @@
     "email": "timofeev2001maksim@gmail.com"
   },
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "publishConfig": {
     "access": "public"
   },
@@ -18,6 +18,6 @@
     "@trivago/prettier-plugin-sort-imports": "^5.2.2"
   },
   "exports": {
-    "prettier": "./src/prettier.config.mjs"
+    "./prettier": "./src/prettier.config.mjs"
   }
 }
