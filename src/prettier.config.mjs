@@ -10,10 +10,15 @@ export default {
     importOrderSortSpecifiers: true,
     importOrderCaseInsensitive: true,
     importOrderParserPlugins: [
-        "classProperries",
-        "decotators-legacy",
+        "classProperties",
+        "decorators-legacy",
         "typescript"
     ],
-    importOrder: ["<THIRD_PARTY_MODULES>", "^@/(.*)$", "^../(.*)", "^./(.*)"],
+    importOrder: [
+        "<THIRD_PARTY_MODULES>",
+        "^@/(.*)$",
+        "^\\.\\./(.*)$",
+        "^\\./(.*)$"
+    ],
     plugins: ["@trivago/prettier-plugin-sort-imports"]
 }
